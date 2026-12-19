@@ -2,9 +2,9 @@
   
 # Hi there, I'm Ajinkya! 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=25C2A0&center=true&vCenter=true&width=500&lines=Neovim+Extremist;Full+Stack+Web+Developer;Always+Learning+and+Coding)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=25C2A0&center=true&vCenter=true&width=500&lines=AI+Engineer;Full+Stack+Web+Developer;Always+Learning+and+Coding)](https://git.io/typing-svg)
 
-Welcome to my GitHub profile! I'm a passionate Full Stack Web Developer dedicated to building scalable web applications, crafting intuitive user interfaces, and designing robust backend architectures.
+Welcome to my GitHub profile! I'm a passionate AI Engineer + Full Stack Web Developer dedicated to building scalable web applications, crafting intuitive user interfaces, and designing robust backend architectures.
 
 </div>
 
@@ -12,7 +12,7 @@ Welcome to my GitHub profile! I'm a passionate Full Stack Web Developer dedicate
 
 ## 🚀 About Me
 
-*   🌐 **Specialization:** I specialize in **Full Stack Development**, bridging the gap between elegant front-end interfaces and efficient, secure backend logic.
+*   🌐 **Specialization:** I specialize in **AI Engineer + Full Stack Development**, bridging the gap between elegant front-end interfaces and efficient, secure backend logic.
 *   💻 **Tech Enthusiast:** I enjoy working across the entire web stack, from designing RESTful APIs and managing databases to creating responsive, interactive UIs.
 *   🛠️ **Workflow:** I am an avid Neovim user, keeping my workflow highly customized and relying strictly on its native, modern package management capabilities for a clean and fast setup.
 *   🤝 **Collaboration:** Always open to collaborating on interesting open-source web projects or hackathons!
